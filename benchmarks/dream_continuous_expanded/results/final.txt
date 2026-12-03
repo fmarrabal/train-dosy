@@ -1,0 +1,38 @@
+mf all 512 W1 0.04583 chan 0.0955 pred/sigma 0.22145 pred_abs 0.002956 width_mae 0.10392 physical 512 num 429 shoulder_y None
+mf narrow 128 W1 0.05158 chan 0.10252 pred/sigma 0.22134 pred_abs 0.002928 width_mae 0.15716 physical 128 num 120 shoulder_y None
+mf wide 128 W1 0.03361 chan 0.08022 pred/sigma 0.22507 pred_abs 0.00301 width_mae 0.07053 physical 128 num 89 shoulder_y None
+mf skew 128 W1 0.04871 chan 0.09798 pred/sigma 0.22394 pred_abs 0.002999 width_mae 0.1056 physical 128 num 120 shoulder_y None
+mf shoulder 128 W1 0.04942 chan 0.10127 pred/sigma 0.21543 pred_abs 0.002889 width_mae 0.08241 physical 128 num 100 shoulder_y None
+mf 30 128 W1 0.09166 chan 0.22351 pred/sigma 0.22683 pred_abs 0.007561 width_mae 0.25455 physical 128 num 127 shoulder_y None
+mf 80 128 W1 0.04431 chan 0.08789 pred/sigma 0.21757 pred_abs 0.00272 width_mae 0.09878 physical 128 num 118 shoulder_y None
+mf 200 128 W1 0.02652 chan 0.04331 pred/sigma 0.22068 pred_abs 0.001103 width_mae 0.03644 physical 128 num 97 shoulder_y None
+mf 500 128 W1 0.02083 chan 0.02728 pred/sigma 0.2207 pred_abs 0.000441 width_mae 0.02592 physical 128 num 87 shoulder_y None
+dream all 512 W1 0.30662 chan 0.37178 pred/sigma 1.33537 pred_abs 0.010825 width_mae 0.77467 physical 512 num None shoulder_y 26
+dream narrow 128 W1 0.30304 chan 0.36393 pred/sigma 1.29017 pred_abs 0.009908 width_mae 0.92748 physical 128 num None shoulder_y 2
+dream wide 128 W1 0.32976 chan 0.3942 pred/sigma 1.54549 pred_abs 0.01258 width_mae 0.71361 physical 128 num None shoulder_y 10
+dream skew 128 W1 0.32665 chan 0.39102 pred/sigma 1.43988 pred_abs 0.011393 width_mae 0.85633 physical 128 num None shoulder_y 9
+dream shoulder 128 W1 0.26703 chan 0.33798 pred/sigma 1.06594 pred_abs 0.009416 width_mae 0.60126 physical 128 num None shoulder_y 5
+dream 30 128 W1 0.50212 chan 0.66179 pred/sigma 0.69366 pred_abs 0.023122 width_mae 1.04026 physical 128 num None shoulder_y 15
+dream 80 128 W1 0.26679 chan 0.33228 pred/sigma 0.70156 pred_abs 0.00877 width_mae 0.78033 physical 128 num None shoulder_y 4
+dream 200 128 W1 0.22866 chan 0.25443 pred/sigma 1.17135 pred_abs 0.005857 width_mae 0.64956 physical 128 num None shoulder_y 4
+dream 500 128 W1 0.22892 chan 0.23863 pred/sigma 2.77491 pred_abs 0.00555 width_mae 0.62852 physical 128 num None shoulder_y 3
+tik all 512 W1 0.07663 chan 0.14601 pred/sigma 0.2675 pred_abs 0.003401 width_mae 0.10197 physical 512 num None shoulder_y 10
+tik narrow 128 W1 0.08937 chan 0.14214 pred/sigma 0.28144 pred_abs 0.003363 width_mae 0.21337 physical 128 num None shoulder_y 0
+tik wide 128 W1 0.08294 chan 0.16889 pred/sigma 0.27073 pred_abs 0.003506 width_mae 0.09719 physical 128 num None shoulder_y 5
+tik skew 128 W1 0.07171 chan 0.13936 pred/sigma 0.2615 pred_abs 0.00341 width_mae 0.06906 physical 128 num None shoulder_y 0
+tik shoulder 128 W1 0.06248 chan 0.13365 pred/sigma 0.25632 pred_abs 0.003324 width_mae 0.02825 physical 128 num None shoulder_y 5
+tik 30 128 W1 0.12838 chan 0.30369 pred/sigma 0.25534 pred_abs 0.008511 width_mae 0.13251 physical 128 num None shoulder_y 0
+tik 80 128 W1 0.07873 chan 0.14324 pred/sigma 0.25376 pred_abs 0.003172 width_mae 0.10706 physical 128 num None shoulder_y 3
+tik 200 128 W1 0.05525 chan 0.08169 pred/sigma 0.26588 pred_abs 0.001329 width_mae 0.0923 physical 128 num None shoulder_y 3
+tik 500 128 W1 0.04414 chan 0.05541 pred/sigma 0.29499 pred_abs 0.00059 width_mae 0.076 physical 128 num None shoulder_y 4
+PAIRED_W1 mf tik -0.030793915911692796 [-0.03453187 -0.02708703]
+PAIRED_W1 mf dream -0.26079051660327335 [-0.27603879 -0.24582312]
+PAIRED_W1 tik dream -0.22999660069158054 [-0.24449652 -0.21602855]
+BOUNDS 30 fast4 32 32 0.9999999999999997 32
+BOUNDS 30 fast5 32 32 0.8979442981610852 32
+BOUNDS 80 fast4 32 32 0.9804995677892119 32
+BOUNDS 80 fast5 32 32 0.7727359120679542 32
+BOUNDS 200 fast4 32 32 0.9450785301498957 32
+BOUNDS 200 fast5 32 32 0.5587924527696664 32
+BOUNDS 500 fast4 32 32 0.9063128629578121 32
+BOUNDS 500 fast5 32 32 0.5331456447804122 32
